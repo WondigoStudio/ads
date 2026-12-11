@@ -17,7 +17,11 @@ public class Task6 {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         tower(n, 'A', 'С', 'B');
-        System.out.println("moves "+k1);
+        if(n<=0){
+            System.out.println("Wrong input");
+            return;
+        }
+        System.out.println("moves "+k2);
         System.out.println("calls "+k1);
     }
 

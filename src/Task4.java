@@ -22,6 +22,10 @@ public class Task4 {
         p = sc.nextInt();
         q = sc.nextInt();
         int n = sc.nextInt();
+        if(n<=1){
+            System.out.println("Wrong input");
+            return;
+        }
         System.out.println(g(n));
         System.out.println("calls "+k1);
     }

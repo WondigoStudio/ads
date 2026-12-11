@@ -14,6 +14,10 @@ public class Task7 {
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
+        if(n<=0){
+            System.out.println("Wrong input");
+            return;
+        }
         System.out.println(climb(n));
         System.out.println("calls "+k1);
     }
