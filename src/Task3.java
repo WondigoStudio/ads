@@ -31,7 +31,7 @@ public class Task3 {
         int n = sc.nextInt();
         int m = sc.nextInt();
         if(m<=0 || n<0){
-            return;
+            System.out.println("Wrong input");
         }
 
         System.out.println(power1(a, n, m));
