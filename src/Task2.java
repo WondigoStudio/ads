@@ -19,6 +19,7 @@ public class Task2 {
         int n = sc.nextInt();
         if(n<=0){
             System.out.println("Wrong input");
+            return;
         }
         int[] a = new int [n];
         for(int i=0; i<n; i++) {
