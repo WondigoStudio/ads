@@ -17,6 +17,7 @@ public class Main {
         int n = sc.nextInt();
         int b = sc.nextInt();
         if (b<2) {
+            System.out.println("Wrong input");
             return;
         }
         if (n<0) {
